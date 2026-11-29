@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Am alten Güterbahnhof – Look & Feel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600&display=swap">
+<style>
+:root{--bg:#FFFFFF;--fg:#3A3D42;--muted:#6F737A;--line:#E1E2E4;--soft:#F4F4F3;--rost:#A8452C;--rost-d:#8A3724;--tann:#2E4A3F;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Sora","Segoe UI",system-ui,sans-serif;font-weight:300;line-height:1.7;font-size:16px}
+.w{max-width:1040px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+header{padding:clamp(48px,9vw,110px) 0 clamp(40px,6vw,72px)}
+.wm{font-size:clamp(22px,4vw,34px);font-weight:300;letter-spacing:.14em;line-height:1.25}
+header p{color:var(--muted);max-width:52ch;margin:28px 0 0}
+section{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.6vw,34px);font-weight:200;letter-spacing:-.02em;margin:0 0 6px;line-height:1.15}
+.sub{color:var(--muted);margin:0 0 36px;max-width:56ch}
+.sw{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.sw>div{border:1px solid var(--line)}
+.sw i{display:block;height:120px}
+.sw p{margin:0;padding:12px 14px 14px;font-size:13px;line-height:1.5}
+.sw b{display:block;font-weight:600;font-size:14px}
+.bar{display:flex;height:14px;margin-top:28px}
+.type{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px)}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row em{font-style:normal;font-size:12px;color:var(--muted);white-space:nowrap}
+.ic{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ic div{border:1px solid var(--line);padding:28px 10px 16px;text-align:center;font-size:13px;color:var(--muted)}
+.ic svg{width:32px;height:32px;display:block;margin:0 auto 14px;stroke:var(--fg);fill:none;stroke-width:1.25;stroke-linecap:square;stroke-linejoin:miter}
+.ic div.on svg{stroke:var(--rost)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:15px;font-weight:400;padding:14px 26px;border:1px solid var(--rost);background:var(--rost);color:#fff;border-radius:0;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:square}
+.btn:hover{background:var(--rost-d);border-color:var(--rost-d)}
+.btn.sec{background:transparent;color:var(--fg);border-color:var(--fg)}
+.btn.sec:hover{background:var(--fg);color:var(--bg)}
+.btn.txt{background:none;border:0;padding:14px 0;color:var(--rost);border-bottom:1px solid var(--rost)}
+.btn.txt:hover{color:var(--rost-d);background:none}
+.btn:disabled{background:var(--soft);border-color:var(--line);color:var(--muted);cursor:not-allowed}
+.btn:focus-visible,input:focus-visible{outline:3px solid #9AA9C4;outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:28px}
+.lbl{font-size:13px;color:var(--muted);margin:32px 0 12px}
+input{font:inherit;font-weight:300;padding:14px 16px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:0;width:100%;max-width:340px}
+input:focus{border-color:var(--rost)}
+.tag{display:inline-block;padding:4px 14px;border:1px solid var(--line);font-size:13px;margin:0 8px 8px 0}
+.tag.on{background:var(--rost);border-color:var(--rost);color:#fff}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,48px)}
+.rules h3{font-size:17px;font-weight:400;margin:0 0 6px}.rules p{margin:0;color:var(--muted);font-size:15px}
+.tag.gr{background:var(--tann);border-color:var(--tann);color:#fff}.panel{background:var(--tann);color:#fff;padding:clamp(24px,4vw,40px);margin-top:28px}.panel h3{font-weight:200;font-size:26px;margin:0 0 8px;letter-spacing:-.02em}.panel p{margin:0;color:#DCE5E0;max-width:48ch}.ic div.gr svg{stroke:var(--tann)}
+@media(max-width:760px){.sw{grid-template-columns:repeat(2,1fr)}.type,.rules{grid-template-columns:1fr}.ic{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<div class="w">
+<header>
+<div class="wm">AM ALTEN<br>GÜTERBAHNHOF</div>
+<p>Look & Feel für die Community-Website in Köln-Ehrenfeld: ruhig, klar, viel Weiß. Dunkelgrau für Text, Rostrot als einzige Farbe mit Signalwirkung.</p>
+</header>
+
+<section>
+<h2>Farben</h2>
+<p class="sub">Etwa 80 % Weiß und helle Flächen, 12 % Dunkelgrau, 4 % Rostrot, 4 % Tannengrün als Sonderfarbe.</p>
+<div class="sw">
+<div><i style="background:#FFFFFF"></i><p><b>Weiß</b>#FFFFFF<br>Seitenhintergrund</p></div>
+<div><i style="background:#F4F4F3"></i><p><b>Nebel</b>#F4F4F3<br>Flächen, Felder</p></div>
+<div><i style="background:#8A8D93"></i><p><b>Stahlgrau</b>#8A8D93<br>Nebentext, Linien</p></div>
+<div><i style="background:#3A3D42"></i><p><b>Dunkelgrau</b>#3A3D42<br>Text, Überschriften</p></div>
+<div><i style="background:#A8452C"></i><p><b>Rostrot</b>#A8452C<br>Buttons, Links</p></div>
+<div><i style="background:#2E4A3F"></i><p><b>Tannengrün</b>#2E4A3F<br>Sonderfarbe</p></div>
+</div>
+<div class="bar" aria-hidden="true"><span style="flex:80;background:#F4F4F3"></span><span style="flex:12;background:#3A3D42"></span><span style="flex:4;background:#A8452C"></span><span style="flex:4;background:#2E4A3F"></span></div>
+</section>
+
+<section>
+<h2>Schrift</h2>
+<p class="sub">Sora, sehr leicht für Überschriften, Regular nur für Buttons und Betonung.</p>
+<div class="type">
+<div>
+<div class="row"><span style="font-size:48px;font-weight:200;letter-spacing:-.03em;line-height:1.1">Wohnen</span><em>H1 · 200 · 48–72 px</em></div>
+<div class="row"><span style="font-size:30px;font-weight:200;letter-spacing:-.02em">Gemeinsam bauen</span><em>H2 · 200 · 30 px</em></div>
+<div class="row"><span style="font-size:19px;font-weight:400">Zwischenüberschrift</span><em>H3 · 400 · 19 px</em></div>
+<div class="row"><span>Fließtext in 16 px, Zeilenhöhe 1,7.</span><em>Text · 300</em></div>
+<div class="row"><span style="font-size:13px;color:var(--muted)">Beschriftung, Datum, Ort</span><em>Klein · 300 · 13 px</em></div>
+</div>
+<div>
+<p style="font-size:64px;font-weight:200;letter-spacing:-.04em;line-height:1;margin:0 0 14px">Aa Gg</p>
+<p style="margin:0;color:var(--muted)">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>ÄÖÜß 0123456789</p>
+<p style="margin:20px 0 0;color:var(--muted);font-size:14px">Wortmarke immer in Großbuchstaben mit weitem Abstand (0,14 em). Überschriften in normaler Schreibung, kein Fettdruck.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Icons</h2>
+<p class="sub">Feine Linien (1,25 px), eckige Enden, 32 px Raster. Dunkelgrau, aktiv in Rostrot, im Zweitrang in Tannengrün.</p>
+<div class="ic">
+<div class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg>Wohnen</div>
+<div><svg viewBox="0 0 24 24"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4"/></svg>Termine</div>
+<div><svg viewBox="0 0 24 24"><path d="M4 4h10v16H4zM14 10h6v10h-6M7 8h4M7 12h4M7 16h4"/></svg>Quartier</div>
+<div class="gr"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 15l5-4 4 3 3-2 4 3"/></svg>Kultur</div>
+<div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Ort</div>
+<div><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.3 5 2.4 5 5.8"/></svg>Mitmachen</div>
+<div><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Kontakt</div>
+<div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v1"/></svg>Fragen</div>
+</div>
+</section>
+
+<section>
+<h2>Buttons und Felder</h2>
+<p class="sub">Eckig, flach, ohne Schatten. Rostrot nur für die eine Hauptaktion pro Bildschirm.</p>
+<p class="lbl" style="margin-top:0">Hauptaktion, Zweitaktion, Textlink</p>
+<div class="btns"><button class="btn">Zum Treffen anmelden</button><button class="btn sec">Zeitplan ansehen</button><button class="btn txt">Alle Termine</button></div>
+<p class="lbl">Mit Icon und gesperrt</p>
+<div class="btns"><button class="btn"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg>Weiter</button><button class="btn sec"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Nachricht schreiben</button><button class="btn" disabled>Anmeldung geschlossen</button></div>
+<p class="lbl">Eingabe und Filter</p>
+<input type="email" placeholder="Deine E-Mail-Adresse" aria-label="E-Mail-Adresse">
+<div style="margin-top:20px"><span class="tag on">Alle</span><span class="tag">Wohnen</span><span class="tag">Kultur</span><span class="tag">Termine</span><span class="tag gr">Neu im Veedel</span></div>
+<div class="panel"><h3>Sonderfarbe Tannengrün</h3><p>Für ruhige Flächen wie Fußzeile, Hervorhebung oder Zahlenkachel. Nie für Buttons und nie auf Rostrot.</p></div>
+</section>
+
+<section>
+<h2>Haltung</h2>
+<p class="sub"></p>
+<div class="rules">
+<div><h3>Viel Weiß</h3><p>Große Abstände, wenig Elemente. Jede Seite hat nur eine Aktion in Rostrot.</p></div>
+<div><h3>Ruhig und eckig</h3><p>Keine Schatten, keine Rundungen, keine Verläufe. Linien in hellem Grau trennen Bereiche.</p></div>
+<div><h3>Persönlich</h3><p>Du-Ansprache, kurze Sätze, Buttons nennen die Handlung: „Zum Treffen anmelden“.</p></div>
+</div>
+</section>
+</div>
+</body></html>
