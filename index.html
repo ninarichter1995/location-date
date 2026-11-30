@@ -381,12 +381,41 @@
                 <p class="eyebrow">Transparent &amp; erreichbar</p>
                 <h1>Über das Portal</h1>
             </div>
-            <h2 class="subheading">Wer pflegt dieses Portal?</h2>
-            <div class="notice-card">Wer das Portal pflegt, ist noch nicht bestätigt.</div>
-            <h2 class="subheading">Impressum</h2>
-            <div class="notice-card">Angaben zum Impressum sind noch nicht bestätigt.</div>
-            <h2 class="subheading">Datenschutz</h2>
-            <div class="notice-card">Angaben zum Datenschutz sind noch nicht bestätigt.</div>
+            <details class="legal-disclosure">
+                <summary class="subheading"><span class="disclosure-number">01</span><span>Wer pflegt dieses Portal?</span></summary>
+                <div class="notice-card">Nina Richter für das Studienprojekt</div>
+            </details>
+            <details class="legal-disclosure">
+                <summary class="subheading"><span class="disclosure-number">02</span><span>Impressum</span></summary>
+                <div class="notice-card legal-notice">
+                    <p><strong>Angaben gemäß § 5 DDG</strong></p>
+                    <p><strong>Projektname:</strong><br>Location Date: Community Am Alten Güterbahnhof Köln Ehrenfeld<br>Dozent: Richard Jungkunz</p>
+                    <p><strong>Verantwortlich für den Inhalt:</strong><br>Nina Richter<br>Köln International School of Design (KISD)<br>Ubierring 40<br>50678 Köln</p>
+                    <p><strong>Studiengang:</strong><br>Master Produktdesign und Prozessentwicklung</p>
+                    <p><strong>Kontakt:</strong><br>E-Mail: <a href="mailto:nina_sophia.richter@smail.th-koeln.de">nina_sophia.richter@smail.th-koeln.de</a></p>
+                    <p><strong>Zweck der Website</strong><br>Diese Website wurde im Rahmen eines universitären Webentwicklungsprojekts an der Köln International School of Design (KISD) erstellt. Sie beschäftigt sich mit der Community rund um den Alten Güterbahnhof in Köln-Ehrenfeld und dient akademischen sowie nicht-kommerziellen Zwecken.</p>
+                    <p><strong>Haftung für Inhalte</strong><br>Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte wird jedoch keine Gewähr übernommen.</p>
+                    <p><strong>Urheberrecht</strong><br>Die durch die Projektverantwortliche erstellten Inhalte und Werke auf dieser Website unterliegen dem deutschen Urheberrecht. Eine Verwendung außerhalb der gesetzlichen Grenzen bedarf der vorherigen Zustimmung der jeweiligen Urheber.</p>
+                    <p><strong>Stand:</strong> November 2026</p>
+                </div>
+            </details>
+            <details class="legal-disclosure">
+                <summary class="subheading"><span class="disclosure-number">03</span><span>Datenschutz</span></summary>
+                <div class="notice-card legal-notice">
+                    <p><strong>1. Allgemeine Hinweise</strong></p>
+                    <p>Diese Website ist ein studentisches Webentwicklungsprojekt der Köln International School of Design (KISD). Der Schutz personenbezogener Daten wird ernst genommen. Die Website dient ausschließlich akademischen und nicht-kommerziellen Zwecken.</p>
+                    <p><strong>2. Hosting</strong></p>
+                    <p>Die Website wird über Microsoft Azure Static Web Apps gehostet. Anbieter ist Microsoft. Im Rahmen des Hostings können technisch notwendige Daten, beispielsweise IP-Adressen und Zugriffsdaten, verarbeitet werden.</p>
+                    <p>Weitere Informationen zum Datenschutz bei Microsoft finden sich unter:<br><a href="https://privacy.microsoft.com/de-de/privacystatement">https://privacy.microsoft.com/de-de/privacystatement</a></p>
+                    <p><strong>3. Passwortschutz</strong></p>
+                    <p>Der Zugriff auf die Website ist durch ein Passwort beschränkt. Die Zugangsdaten sind ausschließlich für den vorgesehenen Nutzerkreis bestimmt.</p>
+                    <p><strong>4. Cookies und Tracking</strong></p>
+                    <p>Es werden keine Analyse- oder Marketing-Tools eingesetzt. Sofern keine zusätzlichen Cookies oder Tracking-Dienste eingebunden sind, findet kein entsprechendes Tracking statt.</p>
+                    <p><strong>5. Kontakt</strong></p>
+                    <p>Bei Fragen zum Datenschutz kannst du dich an folgende Kontaktadresse wenden:</p>
+                    <p>Nina Richter<br>E-Mail: <a href="mailto:nina_sophia.richter@smail.th-koeln.de">nina_sophia.richter@smail.th-koeln.de</a></p>
+                </div>
+            </details>
         </section>
     </main>
 
@@ -406,6 +435,13 @@
             <button class="theme-toggle theme-toggle-footer" id="theme-toggle" type="button" aria-label="Dark Mode aktivieren" aria-pressed="false" title="Dark Mode aktivieren">
                 <span class="theme-toggle-icon" aria-hidden="true">☾</span>
                 <span class="theme-toggle-label sr-only">Dark Mode</span>
+            </button>
+            <button class="theme-toggle language-toggle" id="language-toggle" type="button" aria-label="Switch language to English" title="Switch language to English">
+                <svg class="language-toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+                </svg>
+                <span class="language-toggle-label">EN</span>
             </button>
         </div>
     </footer>
